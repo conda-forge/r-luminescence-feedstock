@@ -3,7 +3,7 @@
 
 package:
   name: r-luminescence
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e54643a1a505bcb38820cafa66cb21391761bdfc879b440e3476a1b6287fe836
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
